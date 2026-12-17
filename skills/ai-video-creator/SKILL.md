@@ -22,6 +22,8 @@ metadata:
 
 # AI Video Creator
 
+> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+
 Biến ý tưởng sản phẩm hoặc thông điệp bán hàng thành **kịch bản video ngắn tối ưu chuyển đổi cho TikTok & Reels**, hoàn chỉnh từ Hook 3 giây đầu, nhịp dựng theo công thức PAS/AIDA/Problem-Solution-Proof, bảng storyboard từng cảnh, vùng an toàn `9:16` đến các biến thể CTA.
 
 ## Khi nào kích hoạt (When to Use)
