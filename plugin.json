@@ -1,0 +1,18 @@
+{
+  "name": "ai-video-creator",
+  "displayName": "AI Video Creator (AI-03) — Tạo video quảng cáo cho TikTok và Reels",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ai-video-creator",
+  "homepage": "https://github.com/vbc-official/ai-video-creator",
+  "description": "Tạo video quảng cáo cho TikTok và Reels. Dành cho Nhà sáng tạo nội dung.",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Muốn viết kịch bản video quảng cáo ngắn (15s–60s) cho TikTok, Instagram Reels, Facebook Reels hoặc YouTube Shorts",
+    "Cần công thức Hook 3 giây đầu để giữ chân người xem không lướt qua",
+    "Cần bảng storyboard chi tiết từng cảnh (Shot-by-Shot) để tự quay bằng điện thoại hoặc đưa vào công cụ tạo video AI (Sora, Kling, Runway, Veo)"
+  ]
+}
