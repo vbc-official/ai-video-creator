@@ -1,23 +1,7 @@
 ---
 name: ai-video-creator
 description: >-
-  Creates high-retention short-form video ad scripts, 3-second hooks, PAS/AIDA pacing
-  structures, shot-by-shot storyboards, and 9:16 safe-zone layouts for TikTok and Reels.
-  Activate when the user asks to create a TikTok video script, Reels ad, short-form
-  storyboard, or video hook ("tạo kịch bản video TikTok", "làm video quảng cáo Reels",
-  "viết script bán hàng ngắn").
-metadata:
-  code: AI-03
-  title: "AI Video Creator"
-  group: "Tiềm năng"
-  priority: 3
-  target_users: "Nhà sáng tạo nội dung"
-  menu_categories:
-    - "Trending"
-    - "Popular"
-    - "Video & Audio"
-    - "Marketing"
-  version: "1.0.0"
+  Use when applying AI Video Creator: Creates high-retention short-form video ad scripts, 3-second hooks, PAS/AIDA pacing
 ---
 
 # AI Video Creator
