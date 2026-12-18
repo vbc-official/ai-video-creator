@@ -1,7 +1,7 @@
 ---
 name: ai-video-creator
 description: >-
-  Use when applying AI Video Creator: Creates high-retention short-form video ad scripts, 3-second hooks, PAS/AIDA pacing
+  Use when you need to create promotional video scripts for TikTok and Reels | Kích hoạt khi cần tạo video quảng cáo cho TikTok và Reels.
 ---
 
 # AI Video Creator

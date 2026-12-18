@@ -51,6 +51,14 @@ Copy `skills/ai-video-creator/` into `~/.gemini/config/skills/`, `~/.claude/skil
 - *"Cần công thức Hook 3 giây đầu để giữ chân người xem không lướt qua"*
 - *"Cần bảng storyboard chi tiết từng cảnh (Shot-by-Shot) để tự quay bằng điện thoại hoặc đưa vào công cụ tạo video AI (Sora, Kling, Runway, Veo)"*
 
+## English Overview & Agent Prompts
+
+- **Summary:** Create promotional video scripts for TikTok and Reels
+- **Target Audience:** Content Creators
+- **Operating Manual:** See [skills/ai-video-creator/SKILL.md](./skills/ai-video-creator/SKILL.md) for full English/Vietnamese instructions, smart defaults, and validation checklists.
+- **Sample English Prompts:**
+- *"Use ai-video-creator to create promotional video scripts for TikTok and Reels."*
+
 ---
 
 ## License / Giấy phép

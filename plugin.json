@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-video-creator",
   "homepage": "https://github.com/vbc-official",
-  "description": "Create promotional video scripts for TikTok and Reels. Tạo video quảng cáo cho TikTok và Reels. Target: Content Creators / Nhà sáng tạo nội dung.",
+  "description": "Create promotional video scripts for TikTok and Reels | Tạo video quảng cáo cho TikTok và Reels",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Muốn viết kịch bản video quảng cáo ngắn (15s-60s) cho TikTok, Instagram Reels, Facebook Reels hoặc YouTube Shorts",
