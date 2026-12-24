@@ -65,3 +65,7 @@ Copy `skills/ai-video-creator/` into `~/.gemini/config/skills/`, `~/.claude/skil
 
 Released under the **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (VBC).
 Published by [Vietnam Enterprise Community Development Co., Ltd. (VBC)](https://github.com/vbc-official).
+
+---
+
+**Cộng đồng Doanh nghiệp Việt Nam** — https://congdongdoanhnghiep.vn
